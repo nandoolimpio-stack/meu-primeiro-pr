@@ -1,13 +1,13 @@
 # Meu Primeiro PR
 
-Bem vindo ao meu repositório de aprendizado!
+Bem-vindo ao meu repositório de aprendizado!
 
-Este projeto foi criado para praticr o fluxo de contribuição com Pull Requests.
+Este projeto foi criado para praticar o fluxo de contribuição com Pull Requests.
 
 ## O que é um Pull Request?
 
-Um Pull Request (PR) é uma forma de propor mudansas em um repositório.
-Ele permite que outras pessoas revisem seu codigo antes de ser integrado.
+Um Pull Request (PR) é uma forma de propor mudanças em um repositório.
+Ele permite que outras pessoas revisem seu código antes de ser integrado.
 
 ## Como contribuir
 
@@ -16,7 +16,7 @@ Ele permite que outras pessoas revisem seu codigo antes de ser integrado.
 3. Faça um commit com suas mudanças
 4. Abra um Pull Request
 
-## Technologias
+## Tecnologias
 
 - Git
 - GitHub
